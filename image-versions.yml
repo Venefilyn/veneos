@@ -15,7 +15,7 @@ images:
     name: ucore-hci-stable
     image: ghcr.io/ublue-os/ucore-hci
     tag: stable
-    digest: sha256:9fd0917a350b5bd4986f2e2994fb63fc239072f607a0c80dcdc16b997f06261d
+    digest: sha256:96e4aa6caf24cce9cff3af0fe34136efaf6f8906ad48a63a3efe107171f12db4
 
   - &ucore-testing
     name: ucore-hci-testing
