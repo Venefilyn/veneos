@@ -21,7 +21,7 @@ images:
     name: ucore-hci-testing
     image: ghcr.io/ublue-os/ucore-hci
     tag: testing
-    digest: sha256:3f82ba3df19fbfe7f1f4b5e94813c10b6f3cc0739cc8685599bad85a1752bc20
+    digest: sha256:51481d3312a7d31c09e23a1c21cc3a068a70df068e3e365837c13722b340d0f1
 
   # https://github.com/coreos/chunkah
   - name: chunkah
