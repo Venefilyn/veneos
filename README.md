@@ -13,7 +13,7 @@ Primarily intended for myself.
 
 ### Desktop
 
-- Built on Fedora Atomic 44
+- Built on Fedora Atomic 45
 - Uses [Bazzite](https://bazzite.gg/) as the base image
 - GNOME 50
 - Optimized for AMD GPU
