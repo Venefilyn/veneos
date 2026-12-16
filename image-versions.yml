@@ -3,7 +3,7 @@ images:
     name: bazzite-gnome-stable
     image: ghcr.io/ublue-os/bazzite-gnome
     tag: stable-45
-    digest:  sha256:74b8dba28381f7e40594d751bb66b590f7f1295dde177227f2e90fcd30e73049
+    digest:  sha256:9414c265b571c1fb5129d874402a31192cd528019f8b12a4f0d27f478d06c256
 
   - &bazzite-testing
     name: bazzite-gnome-testing
