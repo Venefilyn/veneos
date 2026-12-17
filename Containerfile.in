@@ -1,5 +1,5 @@
 ARG BASE_IMAGE="ghcr.io/ublue-os/bazzite-gnome"
-ARG TAG_VERSION="latest@sha256:9414c265b571c1fb5129d874402a31192cd528019f8b12a4f0d27f478d06c256"
+ARG TAG_VERSION="latest@sha256:212eac7d31de0a7bf2b60e6532b3bbcc3105862bbfe5a979d3baeb3b3ded5011"
 
 FROM scratch AS ctx
 COPY build_files cosign.pub /
